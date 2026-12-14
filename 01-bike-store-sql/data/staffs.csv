@@ -1,0 +1,11 @@
+staff_id,first_name,last_name,phone,email,active,store_id,manager_id
+1,Fabiola,Jackson,(831) 555-5554,fabiola.jackson@bikes.shop,1,1,NULL
+2,Mireya,Copeland,(831) 555-5555,mireya.copeland@bikes.shop,1,1,1
+3,Genna,Serrano,(831) 555-5556,genna.serrano@bikes.shop,1,1,2
+4,Virgie,Wiggins,(831) 555-5557,virgie.wiggins@bikes.shop,1,1,2
+5,Jannette,David,(516) 379-4444,jannette.david@bikes.shop,1,2,1
+6,Marcelene,Boyer,(516) 379-4445,marcelene.boyer@bikes.shop,1,2,5
+7,Venita,Daniel,(516) 379-4446,venita.daniel@bikes.shop,1,2,5
+8,Kali,Vargas,(972) 530-5555,kali.vargas@bikes.shop,1,3,1
+9,Layla,Terrell,(972) 530-5556,layla.terrell@bikes.shop,1,3,7
+10,Bernardine,Houston,(972) 530-5557,bernardine.houston@bikes.shop,1,3,7
